@@ -1,0 +1,105 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+.background{
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(to bottom, rgb(19, 177, 229), rgb(21, 21, 179));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container{
+    width: 100%;
+    height: auto;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px;
+    max-width: 300px;
+    gap: 5px;
+    border: solid 3px midnightblue;
+}
+.resultado{
+    width: 100%;
+    height: 50px;
+    background-color: cadetblue;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    padding: 10px;
+    font-size: 24px;
+    box-shadow: inset 2px 2px 4px rgba(0, 0, 0, 0.342);
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    color: white;
+}
+.numeros{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 5px;
+    width: 70%;
+    background-color: cornflowerblue;
+    border-radius: 10px;
+}
+.numero{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-color: lightgray;
+    color: midnightblue;
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.342);
+    border-radius: 5px;
+    max-height: 50px;
+    cursor: pointer;
+    font-size: 1.5em;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    transition: .5s;
+}
+.numero:hover{
+    background-color: gray;
+    color: white;
+}
+.operacao{
+    display: flex;
+    flex-direction: column;
+    width: 25%;
+    gap: 5px;
+    padding: 5px;
+    border-radius: 5px;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 28, 81, 0.715);
+}
+.operador{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    background-color: gray;
+    color: white;
+    text-align: center;
+    border-radius: 5px;
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.342);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    cursor: pointer;
+    transition: .5s;
+}
+.operador:hover{
+    background-color: black;
+}
